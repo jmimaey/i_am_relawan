@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979123869140",
+    "project_id": "i-am-relawan-18684",
+    "storage_bucket": "i-am-relawan-18684.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979123869140:android:d69b121cc085b5bd7c7241",
+        "android_client_info": {
+          "package_name": "com.example.iam_relawan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuIuxaQ9lN79j19Mz8oPpS6ywnyAcm1o8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
